@@ -1,18 +1,17 @@
 {
+  "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
     "hw-maas-plan": {
       "name": "Huawei MaaS Token Plan",
       "baseUrl": "https://api.modelarts-maas.com/plan/v2",
       "api": "openai-completions",
       "compat": {
-        "supportsDeveloperRole": false,
-        "thinkingFormat": "deepseek",
-        "maxTokensField": "max_tokens"
+        "thinkingFormat": "deepseek"
       },
       "models": [
         {
           "id": "deepseek-v4.1-flash-1017",
-          "name": "DeepSeek v4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1017",
           "reasoning": true,
           "thinkingLevelMap": {
             "off": "none",
